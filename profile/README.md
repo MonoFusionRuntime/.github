@@ -55,39 +55,71 @@ Only the Windows OpenGL runtime is public at the current moment.
 
 ## Supported Extensions
 - Advanced Comment Object
+- Advanced Direction Object
+- Advanced Function Object
+- Amazon FireTV
 - Animation Info Object
 - ASCII
 - ASCII Character Object
+- Base64 object
 - Behind The Runtime
 - Bitwise Helper Object
 - Bitwiser Object
 - Commentor Object
 - Crasher
+- Deck of Cards
 - DeltaX
+- Direction Calculator
 - Easing Object
 - FMod Object
 - Function Eggtimer
 - Gamejolt API
-- Integer Split
-- Date & Time
 - Ini Object
-- Randomizer Object
-- Runtime Object
+- Integer Split
 - Layer Object
+- Local IP
+- Local IP++
 - Microtimer
+- MMF2/CF Params object
+- Move Safely 2 Object
 - Movement Timer Base
 - Movement Timer Control
+- MT Random object
+- NRG753 Volume Information
+- Object Mover
+- Open URLs Object
+- OS Object
 - Path Control
 - Pathfinding Object
 - Perspective Object
 - POW 2o3
+- Preset Array
+- Prime object
+- Randomizer Object
+- Runtime Object
+- SDL Object*
 - Seconds to HMS
+- Set Leading Zeros and N Digits After Decimal Point
 - Store Float Object
+- String comparision
 - String Repeater
 - String Tokenizer
 - Substring Replace Unicode
+- Wargame Map Object
 - Wizard Timon
 - XBOX Gamepad
+
+\* SDL Object is a paid extension, therefore the MonoFusion port is not public.
+
+## Supported Movements
+- Circular
+- Drag and Drop
+- InAndOut movement
+- Invaders
+- Mvt1 Template Movement
+- Pinball movement
+- Regular Polygon
+- Simple Ellipse
 
 ## Shaders
 Shaders are fully supported by MonoFusion, and has an automatic shader converter that will ***attempt*** to convert DX9 .fx shaders into a MonoFusion shader. This is prone to failure however, so anytime a shader is converted, a .fxmg file will be created in your `Clickteam/Effects` folder, which you can modify, and will be used by MonoFusion the next time it's used.
@@ -183,22 +215,24 @@ If you'd like to submit it to my repositories, please ping me in the Discord!
     
 ## Extension Porters
 - [Yunivers](https://github.com/AITYunivers)
+    - Amazon FireTV
     - Animation Info Object
     - DeltaX
     - Easing Object
     - Function Eggtimer
     - Gamejolt API
-    - Date & Time
     - Ini Object
     - Layer Object
     - Movement Timer Control
     - Path Control
     - Pathfinding Object
     - Perspective Object
+    - SDL Object
     - String Tokenizer
     - XBOX Gamepad
 - [RainbowHype](https://github.com/RainbowHype123)
     - Advanced Comment Object
+    - Advanced Direction Object
     - ASCII
     - ASCII Character Object
     - Behind The Runtime
@@ -206,19 +240,42 @@ If you'd like to submit it to my repositories, please ping me in the Discord!
     - Bitwiser Object
     - Commentor Object
     - Crasher
+    - Direction Calculator
     - FMod Object
     - Integer Split
-    - Runtime Object
+    - Local IP
     - Microtimer
+    - MMF2/CF Params object
+    - Move Safely 2 Object
     - Movement Timer Base
+    - MT Random object
+    - NRG753 Volume Information
+    - Object Mover
+    - Open URLs Object
     - POW 2o3
+    - Prime object
+    - Runtime Object
     - Seconds to HMS
+    - Set Leading Zeros and N Digits After Decimal Point
     - Store Float Object
+    - String comparision
     - String Repeater
     - Substring Replace Unicode
+    - Wargame Map Object
     - Wizard Timon
+- [DrEzeanDev](https://github.com/DrEzeanDev)
+    - Advanced Function Object
+    - Base64 object
+    - Deck of Cards
+    - Local IP++
+    - OS Object
+    - Preset Array
 - [Kostya](https://github.com/1987kostya)
     - Randomizer Object
 
 # Cliff Notes
 MonoFusion is just something I work on spontaniously, idk if it'll ever be ready for production, idk if I'll ever make it open source, it just kinda exists. It also just has a lot of issues, and lacks a lot of common extensions. I currently have Ini++, String Parser, and Bluewing Client in the works, but idk when I'll make the next release, or if it'll be anytime soon, lol. Currently 436/698 ACEs are supported, that's 128 actions, 49 conditions, and 85 expressions that are unsupported atm, most of which are just related to the Formatted Text object, but excluding those it's 93 actions, 49 conditions, and 53 expressions. Nothing related to sounds is supported at the moment as the sound bank is being rewritten, but anything basic should work fine. MonoGame is coming out with some [pretty cool things](https://docs.monogame.net/roadmap/) soon, including a web target, a unified shader language using slang, better font support, and video support. These will all definitely change MonoFusion, and also there's the new Vulkan and DirectX 12 platforms that I have yet to implement, and the new Content Builder system. I also wanna redo the entire font renderer to stop using MonoGame entirely, and start using [FontStashSharp](https://github.com/FontStashSharp/FontStashSharp). So yeah, lots a plans. Thanks for reading.
+
+----
+
+Hi me again, it's now the second release of MonoFusion so maybe I should say a few words like I did for the first release. Nothing I mentioned before has come to play just yet, I did start on [FontStashSharp](https://github.com/FontStashSharp/FontStashSharp) support but it's really a refactor of the entire runtime and I was not looking forward to it so I just stopped working on it lol. Recently I ported [SDL Object](https://www.patreon.com/clickteam_phi/posts/patreon-106216938), thanks to Phi who sent me the source code. [RainbowHype](https://github.com/RainbowHype123) has also put in work porting 13 more extensions since release 1, and [DrEzeanDev](https://github.com/DrEzeanDev) joined on and has ported 6 extensions thus far. They're not very big extensions, so I'm still proportionally writing the most code, but it's better to have them than to not, so.. That's all I really have to say. Thanks for reading.
